@@ -63,7 +63,7 @@ export default function AboutPreview() {
               {/* Remember to swap the image source below */}
               <img
                 src="/images/about.png"
-                alt="Kompassionate Care Community Lifestyle"
+                alt="Residents enjoying daily life at Kompassionate Care adult foster home"
                 className="w-full h-full object-cover object-center transform hover:scale-[1.03] transition-transform duration-700"
                 loading="lazy"
                 decoding="async"

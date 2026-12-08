@@ -33,7 +33,9 @@ export default function OurHomePreview() {
             <div className="rounded-[40px] overflow-hidden shadow-xl h-[520px]">
               <img
                 src="/images/home.png"
-                alt="Kompassionate Care Home"
+                alt="Exterior of the Kompassionate Care adult foster home in Hillsboro, Oregon"
+                loading="lazy"
+                decoding="async"
                 className="w-full h-full object-cover hover:scale-105 transition duration-700"
               />
             </div>

@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Image from "next/image";
 import {
   Phone,
   ShieldCheck,
@@ -14,13 +15,13 @@ export default function Hero() {
     <section className="relative min-h-screen lg:min-h-0 lg:h-[80vh] xl:h-[90vh] overflow-hidden bg-[#035346] flex items-center pt-28 pb-16 lg:py-0">
       {/* Background */}
       <div className="absolute inset-0 z-0 select-none pointer-events-none w-full h-full">
-        <img
+        <Image
           src="/hero.png"
-          alt="Kompassionate Care Background"
-          className="w-full h-full object-cover object-center lg:object-[85%_center]"
-          onError={(e) => {
-            e.currentTarget.src = "/hero.png";
-          }}
+          alt="Caregiver with a resident at Kompassionate Care adult foster home in Hillsboro, Oregon"
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-center lg:object-[85%_center]"
         />
 
         <div className="absolute inset-0 bg-gradient-to-r from-[#035346]/90 via-[#035346]/75 lg:via-[#035346]/60 to-transparent" />

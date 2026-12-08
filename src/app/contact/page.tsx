@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useMemo, useEffect } from "react";
+import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   MapPin,
@@ -244,10 +245,13 @@ export default function ContactPage() {
         {/* HERO HEADER DISPLAY */}
         <section className="relative h-[460px] sm:h-[520px] w-full overflow-hidden bg-stone-900">
           <div className="absolute inset-0 z-0">
-            <img
+            <Image
               src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&w=2000&q=80"
-              alt="Kompassionate Care Premium Caregivers"
-              className="w-full h-full object-cover object-center opacity-40 mix-blend-luminosity scale-105"
+              alt="Caregiver supporting an elderly resident"
+              fill
+              priority
+              sizes="100vw"
+              className="object-cover object-center opacity-40 mix-blend-luminosity scale-105"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#023b32]/95 via-[#035346]/75 to-transparent" />
             <div className="absolute inset-0 bg-gradient-to-t from-[#FAF8F4] via-transparent to-transparent opacity-100" />
@@ -885,9 +889,9 @@ export default function ContactPage() {
                               Physical Address
                             </p>
                             <p className="text-stone-800 mt-0.5 font-medium text-sm leading-relaxed">
-                              5510 SE Drake Rd
+                              5110 SE Drake Rd
                               <br />
-                              Hillsboro, OR 97129
+                              Hillsboro, OR 97123
                             </p>
                           </div>
                         </div>

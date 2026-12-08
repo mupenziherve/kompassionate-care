@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/site";
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -6,6 +8,13 @@ import Navbar from "../components/layout/Navbar";
 import Footer from "../components/layout/Footer";
 import ServicesClient, { UnifiedService } from "./ServicesClient";
 import { getServices as getServicesFromContentful } from "@/lib/contentful";
+
+export const metadata: Metadata = pageMetadata({
+  title: "Memory Care, Hospice & 24-Hour Care Services",
+  description:
+    "Explore our adult foster care services in Hillsboro, OR: 24-hour supervision, Alzheimer's and dementia memory care, hospice support, behavioral health, developmental disability support, and physical therapy.",
+  path: "/services",
+});
 
 export const revalidate = 3600; // Next.js ISR (revalidate hourly)
 
@@ -206,9 +215,10 @@ export default async function ServicesPage() {
           <div className="absolute inset-0 z-0">
             <Image
               src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=2000&q=80"
-              alt="Kompassionate Care Professional Services"
+              alt="Nurse providing professional care services to a senior"
               fill
               priority
+              sizes="100vw"
               className="object-cover object-center opacity-35 mix-blend-luminosity scale-105"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#023b32]/95 via-[#035346]/80 to-transparent" />

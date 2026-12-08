@@ -222,7 +222,7 @@ export default function Footer() {
                 <span className="text-sm leading-relaxed">
                   5110 SE Drake Rd,
                   <br />
-                  Hillsboro OR, 97123
+                  Hillsboro, OR 97123
                 </span>
               </div>
 
