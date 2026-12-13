@@ -1,8 +1,18 @@
+import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/site";
+import Image from "next/image";
 import React from "react";
 import Navbar from "../components/layout/Navbar";
 import Footer from "../components/layout/Footer";
 import GalleryClient from "./GalleryClient";
 import { getGalleryItems } from "@/lib/contentful";
+
+export const metadata: Metadata = pageMetadata({
+  title: "Tour Our Home",
+  description:
+    "See inside Kompassionate Care: photos of the bedrooms, living spaces, kitchen, dining room, and porches of our adult foster care home in Hillsboro, Oregon.",
+  path: "/gallery",
+});
 
 export const revalidate = 0;
 
@@ -15,10 +25,13 @@ export default async function GalleryPage() {
       <main className="bg-[#FAF8F4] min-h-screen">
         <section className="relative h-[460px] w-full overflow-hidden bg-stone-900">
           <div className="absolute inset-0 z-0">
-            <img
+            <Image
               src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=2000&q=80"
-              className="w-full h-full object-cover opacity-40"
-              alt="Gallery Banner"
+              fill
+              priority
+              sizes="100vw"
+              className="object-cover opacity-40"
+              alt="Bright, comfortable living space inside the Kompassionate Care home"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#023b32]/95 via-[#035346]/75 to-transparent" />
           </div>

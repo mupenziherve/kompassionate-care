@@ -1,9 +1,19 @@
+import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/site";
+import Image from "next/image";
 import React from "react";
 import { ArrowLeft, MessageSquare, Phone } from "lucide-react";
 import Link from "next/link";
 import Navbar from "../components/layout/Navbar";
 import Footer from "../components/layout/Footer";
 import { getFounderBios } from "@/lib/contentful";
+
+export const metadata: Metadata = pageMetadata({
+  title: "About Our Founders",
+  description:
+    "Meet the nurses and caregivers behind Kompassionate Care, an RN-operated adult foster care home in Hillsboro, Oregon built on dignity, compassion, and family-centered care.",
+  path: "/about",
+});
 
 export const revalidate = 0;
 
@@ -18,10 +28,13 @@ export default async function AboutPage() {
         {/* Premium Elegant Header */}
         <section className="relative h-[520px] sm:h-[580px] w-full overflow-hidden bg-[#035346]">
           <div className="absolute inset-0 z-0">
-            <img
+            <Image
               src="/your-custom-hero-image.png"
-              alt="Kompassionate Care Founders and History"
-              className="w-full h-full object-cover object-center transform scale-102"
+              alt="Founders of Kompassionate Care adult foster home in Hillsboro, Oregon"
+              fill
+              priority
+              sizes="100vw"
+              className="object-cover object-center transform scale-102"
             />
             <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-[#035346]/75 to-[#035346]" />
             <div className="absolute inset-0 bg-gradient-to-r from-[#035346]/30 via-transparent to-[#035346]/30" />

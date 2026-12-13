@@ -61,7 +61,9 @@ export default function WhyFamiliesTrust() {
             <div className="relative pt-[75%] sm:pt-[55%] lg:pt-[80%] w-full rounded-2xl overflow-hidden shadow-2xl bg-[#023b32] group">
               <img
                 src="/yeah.jpg"
-                alt="Kompassionate Care Community Standard"
+                alt="Caring, family-style environment at Kompassionate Care in Hillsboro, OR"
+                loading="lazy"
+                decoding="async"
                 className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-[0.16,1,0.3,1] group-hover:scale-103"
               />
               <div className="absolute bottom-4 left-4 z-20 bg-[#035346]/90 backdrop-blur-sm py-2.5 px-4 rounded-xl border border-white/10">
